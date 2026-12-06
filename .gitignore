@@ -20,8 +20,6 @@ dist/
 *.egg-info/
 
 # Fontes locais e artefatos gerados
-/data/
-/models/
 /reports/
 
 # Configurações locais e credenciais
