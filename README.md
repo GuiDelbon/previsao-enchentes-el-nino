@@ -11,7 +11,7 @@ O trabalho contempla processamento e validação das fontes, construção das ba
 - `src/modelagem/`: treinamento, comparação e previsão.
 - `src/validacao/`: verificações dos dados e modelos.
 - `tests/`: testes automatizados.
-- `data/`, `models/` e `reports/`: dados locais, modelos e resultados, ignorados pelo Git.
+- `data/`, `models/`: dados locais, modelos.
 
 ## Como começar
 
